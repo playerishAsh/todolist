@@ -1,0 +1,15 @@
+1.Change the MongoDB URL: In your backend configuration file
+ (often named config.js, .env, or server.js), find the variable for 
+ the MongoDB connection string. It might be named something like MONGODB_URL 
+ or MONGO_URI. Change its value to your actual MongoDB connection URL. For example:
+
+  MONGODB_URL = "your_mongo_db_url"
+
+2.Run the backend: Open a terminal in the backend directory. 
+  Then, run the command to start the backend server, which is typically:
+  npm run dev
+
+3.Start the frontend: Open a new terminal window. Navigate to the todofontet directory (which you likely meant to be 
+  todo-frontend or a similar name). Once in that directory, run the command to start the 
+  frontend application:
+  npm start
